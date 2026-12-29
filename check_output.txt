@@ -1,0 +1,12 @@
+panels per part 4096
+source mean 5969/600
+inside bound 47948220807605883/18014398509481984
+outside bound 3744183712347/2199023255552
+surplus 115352026499941861/4053239664633446400
+Verified constant below 0.29924. Rejected four inflated costs and a coarse grid.
+source mean and costs 9.94833333 2.65795501 1.70127845
+continuous estimate 0.29909838
+negative False outside False minimum sampled margin 0.0014703
+negative False outside True minimum sampled margin 0.3440135
+negative True outside False minimum sampled margin 0.94612
+negative True outside True minimum sampled margin 0.130234
